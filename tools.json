@@ -1,0 +1,53 @@
+{
+  "tools": {
+    "python3": {
+      "description": "Python interpreter (eSim GUI is written in Python)",
+      "min_version": "3.8",
+      "version_cmd": ["python3", "--version"],
+      "version_cmd_windows": ["python", "--version"],
+      "version_regex": "Python (\\d+(?:\\.\\d+)*)",
+      "packages": {"apt": "python3", "winget": "Python.Python.3.12", "choco": "python"},
+      "depends_on": []
+    },
+    "git": {
+      "description": "Version control system",
+      "min_version": "2.20",
+      "version_cmd": ["git", "--version"],
+      "version_regex": "git version (\\d+(?:\\.\\d+)*)",
+      "packages": {"apt": "git", "winget": "Git.Git", "choco": "git"},
+      "depends_on": []
+    },
+    "ngspice": {
+      "description": "Circuit simulator used by eSim",
+      "min_version": "36",
+      "version_cmd": ["ngspice", "--version"],
+      "version_regex": "ngspice-(\\d+(?:\\.\\d+)*)",
+      "packages": {"apt": "ngspice", "winget": null, "choco": null},
+      "depends_on": []
+    },
+    "kicad": {
+      "description": "Schematic capture and PCB design (used as eSim's EDA)",
+      "min_version": "7.0",
+      "version_cmd": ["kicad-cli", "--version"],
+      "version_regex": "(\\d+(?:\\.\\d+)*)",
+      "packages": {"apt": "kicad", "winget": "KiCad.KiCad", "choco": "kicad"},
+      "depends_on": ["python3"]
+    },
+    "ghdl": {
+      "description": "VHDL simulator (used for digital simulation in eSim)",
+      "min_version": "2.0",
+      "version_cmd": ["ghdl", "--version"],
+      "version_regex": "GHDL (\\d+(?:\\.\\d+)*)",
+      "packages": {"apt": "ghdl", "winget": null, "choco": null},
+      "depends_on": []
+    },
+    "verilator": {
+      "description": "Verilog simulator (used by NgVeri in eSim)",
+      "min_version": "4.0",
+      "version_cmd": ["verilator", "--version"],
+      "version_regex": "Verilator (\\d+(?:\\.\\d+)*)",
+      "packages": {"apt": "verilator", "winget": null, "choco": null},
+      "depends_on": ["python3"]
+    }
+  }
+}
