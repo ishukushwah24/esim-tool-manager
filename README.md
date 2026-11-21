@@ -5,7 +5,7 @@ checks and updates the external tools used by **eSim** (Ngspice, KiCad, GHDL, Ve
 
 Submission for: **eSim Semester Long Internship - Autumn 2026, Task 5 (Tool Manager)**
 
-**Author:** Ishu Kushwah | **College:** Madhav Institute of Technology and Science, Gwalior | **Email:** ishukushwah24@email.com | **GitHub:** your-username
+**Author:** Ishu Kushwah | **College:** Madhav Institute of Technology and Science, Gwalior | **Email:** ishukushwah24@email.com | **GitHub:** ishukushwah24
 
 ## Requirements covered
 
